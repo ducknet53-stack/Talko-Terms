@@ -1,0 +1,6 @@
+{
+  "name": "Talko V1 Bilgilendirme ve Politika Merkezi",
+  "description": "Talko V1 için profesyonel, modern, responsive Bilgilendirme ve Politika Merkezi (Kullanım Şartları, Gizlilik, Güvenlik, SSS, Hata Bildirimi ve Özellik Önerileri).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
